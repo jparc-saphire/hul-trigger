@@ -1,0 +1,4 @@
+# 当面はsoftwareディレクトリのみ管理
+/*
+!/software/
+!.gitignore
